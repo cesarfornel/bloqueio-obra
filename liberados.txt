@@ -1,0 +1,14 @@
+# Dominios que NUNCA entram em obra.txt (vale tambem para todos os subdominios)
+# WhatsApp - liberado (uso no trabalho)
+whatsapp.com
+whatsapp.net
+wa.me
+# Instagram - liberado na primeira fase (dez/2026)
+instagram.com
+cdninstagram.com
+fbcdn.net
+ig.me
+instagram.com.br
+instagram.net
+instagramstatic-a.akamaihd.net
+instagram.c10r.facebook.com
