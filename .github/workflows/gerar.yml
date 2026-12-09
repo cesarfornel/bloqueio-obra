@@ -1,0 +1,30 @@
+name: Gerar lista da obra
+on:
+  schedule:
+    - cron: "17 6 * * *"   # todo dia ~03:17 (MS)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [extras.txt, liberados.txt, fontes.txt, build.py]
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar obra.txt
+        run: python3 build.py
+      - name: Publicar no branch dist
+        run: |
+          mkdir out && mv obra.txt out/
+          cd out
+          git init -q -b dist
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add obra.txt
+          git commit -q -m "Lista gerada em $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" dist
