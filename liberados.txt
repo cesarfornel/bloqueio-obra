@@ -12,3 +12,12 @@ instagram.com.br
 instagram.net
 instagramstatic-a.akamaihd.net
 instagram.c10r.facebook.com
+# LinkedIn - liberado (09/12/2026)
+linkedin.com
+licdn.com
+linkedin.com.br
+lnkd.in
+linkedin.com.cdn.cloudflare.net
+licdn.com.cdn.cloudflare.net
+static.licdn.com.cdn.cloudflare.net
+www.linkedin.com.cdn.cloudflare.net
