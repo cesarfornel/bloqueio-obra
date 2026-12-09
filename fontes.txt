@@ -2,3 +2,4 @@
 https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn-only/hosts       # adulto
 https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts   # bets / apostas
 https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/social-only/hosts     # redes sociais
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts   # anuncios, rastreadores, malware
