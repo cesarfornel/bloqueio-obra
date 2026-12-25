@@ -110,3 +110,19 @@ coffeemeetsbagel.com
 www.coffeemeetsbagel.com
 inner-circle.co
 www.inner-circle.co
+# --- Instagram (bloqueado a partir de 25/12/2026, pedido Cesar) ---
+instagram.com
+www.instagram.com
+i.instagram.com
+graph.instagram.com
+api.instagram.com
+b.i.instagram.com
+z-p42-instagram.c10r.instagram.com
+instagram.c10r.instagram.com
+scontent.cdninstagram.com
+static.cdninstagram.com
+cdninstagram.com
+instagram.com.br
+www.instagram.com.br
+ig.me
+instagr.am

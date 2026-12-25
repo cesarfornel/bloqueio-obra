@@ -3,15 +3,8 @@
 whatsapp.com
 whatsapp.net
 wa.me
-# Instagram - liberado na primeira fase (dez/2026)
-instagram.com
-cdninstagram.com
+# fbcdn.net continua liberado: CDN compartilhado (evita quebrar midias do WhatsApp)
 fbcdn.net
-ig.me
-instagram.com.br
-instagram.net
-instagramstatic-a.akamaihd.net
-instagram.c10r.facebook.com
 # LinkedIn - liberado (09/12/2026)
 linkedin.com
 licdn.com
